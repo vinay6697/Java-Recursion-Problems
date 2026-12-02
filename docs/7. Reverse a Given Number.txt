@@ -1,0 +1,73 @@
+7. Reverse a Given Number Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a non-negative integer n, write a Java program to reverse the digits of the given number and return the reversed number using recursion.
+
+EXPLANATION:
+
+Reversing a number means rearranging its digits in the opposite order, such that the last digit becomes the first digit and the first digit becomes the last digit.
+
+For example:
+
+If n = 12345, the reversed number is 54321.
+
+If n = 9876, the reversed number is 6789.
+
+If n = 1200, the reversed number is 21 because leading zeros are not considered in an integer.
+
+If the given number contains only one digit, the reversed number remains the same. If the given number is 0, the reversed number is also 0.
+
+CONSTRAINTS:
+
+- 0 <= n <= 2^31 - 1
+- The input must be a non-negative integer.
+- Negative numbers are not allowed.
+- The reversed number must not exceed the maximum value of the int data type.
+- Leading zeros in the reversed number must be ignored.
+- The problem must be solved using recursion.
+- Do not use loops or built-in reverse methods.
+
+TEST CASE 1:
+
+Input:
+12345
+
+Output:
+reverse of 12345 is: 54321
+
+TEST CASE 2:
+
+Input:
+9876
+
+Output:
+reverse of 9876 is: 6789
+
+TEST CASE 3:
+
+Input:
+1200
+
+Output:
+reverse of 1200 is: 21
+
+TEST CASE 4:
+
+Input:
+7
+
+Output:
+reverse of 7 is: 7
+
+TEST CASE 5:
+
+Input:
+0
+
+Output:
+reverse of 0 is: 0
+
+TIME COMPLEXITY: O(log n)
+
+SPACE COMPLEXITY: O(log n)
