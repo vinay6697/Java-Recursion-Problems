@@ -1,0 +1,72 @@
+Find the Sum of Digits of a Given Number Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a non-negative integer n, write a Java program to calculate and return the sum of all the digits present in the given number using recursion.
+
+EXPLANATION:
+
+The sum of digits of a number is obtained by adding each individual digit present in the given number, irrespective of its position.
+
+For example:
+
+If n = 12345, the sum of digits is 1 + 2 + 3 + 4 + 5 = 15.
+
+If n = 9876, the sum of digits is 9 + 8 + 7 + 6 = 30.
+
+If n = 1005, the sum of digits is 1 + 0 + 0 + 5 = 6.
+
+If the given number contains only one digit, the sum is the number itself. If the given number is 0, the sum of digits is 0.
+
+CONSTRAINTS:
+
+- 0 <= n <= 2^31 - 1
+- The input must be a non-negative integer.
+- Negative numbers are not allowed.
+- The output must be a non-negative integer.
+- The problem must be solved using recursion.
+- Do not use loops.
+
+TEST CASE 1:
+
+Input:
+12345
+
+Output:
+Sum of 12345 is: 15
+
+TEST CASE 2:
+
+Input:
+9876
+
+Output:
+Sum of 9876 is: 30
+
+TEST CASE 3:
+
+Input:
+1005
+
+Output:
+Sum of 1005 is: 6
+
+TEST CASE 4:
+
+Input:
+7
+
+Output:
+Sum of 7 is: 7
+
+TEST CASE 5:
+
+Input:
+0
+
+Output:
+Sum of 0 is: 0
+
+TIME COMPLEXITY: O(log n)
+
+SPACE COMPLEXITY: O(log n)
