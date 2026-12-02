@@ -1,0 +1,71 @@
+4. Find the Sum of First N Natural Numbers Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a positive integer n, write a Java program to calculate and return the sum of the first n natural numbers using recursion.
+
+EXPLANATION:
+
+The sum of the first n natural numbers is obtained by adding all the positive integers starting from 1 up to the given number n.
+
+For example:
+
+If n = 5, the sum is 1 + 2 + 3 + 4 + 5 = 15.
+If n = 4, the sum is 1 + 2 + 3 + 4 = 10.
+If n = 3, the sum is 1 + 2 + 3 = 6.
+If n = 1, the sum is 1.
+
+The program should return the total sum of all natural numbers from 1 to n.
+
+CONSTRAINTS:
+
+- 1 <= n <= 1000
+- The input must be a positive integer.
+- Zero and negative numbers are not allowed.
+- The result must be represented using the long data type.
+- The problem must be solved using recursion.
+- Do not use loops or mathematical summation formulas.
+
+TEST CASE 1:
+
+Input:
+5
+
+Output:
+15
+
+TEST CASE 2:
+
+Input:
+1
+
+Output:
+1
+
+TEST CASE 3:
+
+Input:
+10
+
+Output:
+55
+
+TEST CASE 4:
+
+Input:
+100
+
+Output:
+5050
+
+TEST CASE 5:
+
+Input:
+1000
+
+Output:
+500500
+
+TIME COMPLEXITY: O(n)
+
+SPACE COMPLEXITY: O(n)
