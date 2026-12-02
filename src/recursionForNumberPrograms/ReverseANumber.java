@@ -21,5 +21,4 @@ public class ReverseANumber {
 		
 		return rev;
 	}
-
 }

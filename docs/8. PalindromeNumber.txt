@@ -1,0 +1,74 @@
+Check Whether a Given Number Is a Palindrome Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a non-negative integer n, write a Java program to check whether the given number is a palindrome number or not using recursion.
+
+If the given number is a palindrome, print "It is a palindrome number". Otherwise, print "Not a palindrome number".
+
+EXPLANATION:
+
+A palindrome number is a number that remains the same when its digits are reversed. In other words, the number reads the same from left to right and from right to left.
+
+For example:
+
+If n = 121, its reversed number is 121. Since both numbers are equal, it is a palindrome number.
+
+If n = 12321, its reversed number is 12321. Therefore, it is a palindrome number.
+
+If n = 12345, its reversed number is 54321. Since both numbers are different, it is not a palindrome number.
+
+All single-digit non-negative numbers, including 0, are considered palindrome numbers.
+
+CONSTRAINTS:
+
+- 0 <= n <= 2^31 - 1
+- The input must be a non-negative integer.
+- Negative numbers are not allowed.
+- The reversed number must not exceed the maximum value of the int data type.
+- The problem must be solved using recursion.
+- Do not use loops or built-in reverse methods.
+
+TEST CASE 1:
+
+Input:
+121
+
+Output:
+It is a palindrome number
+
+TEST CASE 2:
+
+Input:
+12345
+
+Output:
+Not a palindrome number
+
+TEST CASE 3:
+
+Input:
+12321
+
+Output:
+It is a palindrome number
+
+TEST CASE 4:
+
+Input:
+7
+
+Output:
+It is a palindrome number
+
+TEST CASE 5:
+
+Input:
+0
+
+Output:
+It is a palindrome number
+
+TIME COMPLEXITY: O(log n)
+
+SPACE COMPLEXITY: O(log n)
