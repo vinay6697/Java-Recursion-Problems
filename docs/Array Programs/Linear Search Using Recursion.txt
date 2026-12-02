@@ -1,0 +1,89 @@
+Linear Search Using Recursion
+
+PROBLEM STATEMENT:
+
+Given an integer array of size n and a target element, write a Java program to search for the target element in the given array using recursion.
+
+If the target element is present in the array, print the target element along with its index. Otherwise, print that the target element is not found.
+
+EXPLANATION:
+
+Linear search is a searching technique used to find a particular element in an array. The search can be performed on both sorted and unsorted arrays.
+
+If the target element appears multiple times in the array, the index of its first occurrence must be returned.
+
+For example:
+
+If the array is [10, 20, 30, 40, 50] and the target is 30, the output should indicate that 30 is found at index 2.
+
+If the array is [10, 20, 30, 40, 50] and the target is 60, the output should indicate that 60 is not found.
+
+If the array is [10, 20, 30, 20, 50] and the target is 20, the output should indicate that 20 is found at index 1 because it is the first occurrence of the target element.
+
+CONSTRAINTS:
+
+- 0 <= n <= 1000
+- -10^9 <= ar[i] <= 10^9
+- -10^9 <= target <= 10^9
+- The array may contain positive numbers, negative numbers and zero.
+- The array may contain duplicate elements.
+- The array can be sorted or unsorted.
+- Array indexing starts from 0.
+- Return -1 if the target element is not found.
+- Return the index of the first occurrence if duplicates exist.
+- The searching operation must be performed using recursion.
+- Do not use loops or built-in searching methods for searching.
+
+TEST CASE 1:
+
+Input:
+5
+10 20 30 40 50
+30
+
+Output:
+30 found at index: 2
+
+TEST CASE 2:
+
+Input:
+5
+10 20 30 40 50
+60
+
+Output:
+60 not found
+
+TEST CASE 3:
+
+Input:
+5
+10 20 30 20 50
+20
+
+Output:
+20 found at index: 1
+
+TEST CASE 4:
+
+Input:
+5
+-10 -20 0 30 -40
+-40
+
+Output:
+-40 found at index: 4
+
+TEST CASE 5:
+
+Input:
+1
+100
+100
+
+Output:
+100 found at index: 0
+
+TIME COMPLEXITY: O(n)
+
+SPACE COMPLEXITY: O(n)
