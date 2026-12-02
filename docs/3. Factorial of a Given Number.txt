@@ -1,0 +1,76 @@
+3. Find the Factorial of a Given Number Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a non-negative integer n, write a Java program to calculate and return the factorial of the given number using recursion.
+
+EXPLANATION:
+
+The factorial of a non-negative integer n is the product of all positive integers from 1 to n. The factorial of a number is represented using the exclamation mark (!).
+
+For example:
+
+5! = 5 * 4 * 3 * 2 * 1 = 120
+4! = 4 * 3 * 2 * 1 = 24
+3! = 3 * 2 * 1 = 6
+2! = 2 * 1 = 2
+1! = 1
+0! = 1
+
+If the given number is 5, the output should be 120 because the product of all positive integers from 1 to 5 is 120.
+
+By mathematical definition, the factorial of 0 is 1. The factorial of a negative integer is not defined.
+
+CONSTRAINTS:
+
+- 0 <= n <= 20
+- The input must be a non-negative integer.
+- Negative numbers are not allowed.
+- The factorial of 0 is 1.
+- The result must be represented using the long data type.
+- The problem must be solved using recursion.
+- Do not use loops or built-in factorial functions.
+
+TEST CASE 1:
+
+Input:
+5
+
+Output:
+120
+
+TEST CASE 2:
+
+Input:
+0
+
+Output:
+1
+
+TEST CASE 3:
+
+Input:
+1
+
+Output:
+1
+
+TEST CASE 4:
+
+Input:
+10
+
+Output:
+3628800
+
+TEST CASE 5:
+
+Input:
+20
+
+Output:
+2432902008176640000
+
+TIME COMPLEXITY: O(n)
+
+SPACE COMPLEXITY: O(n)
