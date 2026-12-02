@@ -1,0 +1,72 @@
+Find the Product of Digits of a Given Number Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a non-negative integer n, write a Java program to calculate and return the product of all the digits present in the given number using recursion.
+
+EXPLANATION:
+
+The product of digits of a number is obtained by multiplying each individual digit present in the given number, irrespective of its position.
+
+For example:
+
+If n = 12345, the product of digits is 1 * 2 * 3 * 4 * 5 = 120.
+
+If n = 9876, the product of digits is 9 * 8 * 7 * 6 = 3024.
+
+If n = 1025, the product of digits is 1 * 0 * 2 * 5 = 0.
+
+If the given number contains only one digit, the product is the number itself. If any digit in the given number is zero, the product of all its digits will be zero.
+
+CONSTRAINTS:
+
+- 0 <= n <= 2^31 - 1
+- The input must be a non-negative integer.
+- Negative numbers are not allowed.
+- The output must be a non-negative integer.
+- The problem must be solved using recursion.
+- Do not use loops.
+
+TEST CASE 1:
+
+Input:
+12345
+
+Output:
+product of 12345 is: 120
+
+TEST CASE 2:
+
+Input:
+9876
+
+Output:
+product of 9876 is: 3024
+
+TEST CASE 3:
+
+Input:
+1025
+
+Output:
+product of 1025 is: 0
+
+TEST CASE 4:
+
+Input:
+7
+
+Output:
+product of 7 is: 7
+
+TEST CASE 5:
+
+Input:
+0
+
+Output:
+product of 0 is: 0
+
+TIME COMPLEXITY: O(log n)
+
+SPACE COMPLEXITY: O(log n)
