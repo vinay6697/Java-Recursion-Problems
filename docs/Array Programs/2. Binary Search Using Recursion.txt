@@ -1,0 +1,88 @@
+Binary Search Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a sorted integer array of size n and a target element, write a Java program to search for the target element in the given array using recursive binary search.
+
+If the target element is present in the array, print "target found at index: " followed by its index. Otherwise, print "target not found".
+
+EXPLANATION:
+
+Binary search is a searching technique used to find a particular element in a sorted array. The given array must be sorted in ascending order for the searching operation to work correctly.
+
+For example:
+
+If the array is [10, 20, 30, 40, 50] and the target is 30, the output should indicate that the target is found at index 2.
+
+If the array is [10, 20, 30, 40, 50] and the target is 60, the output should indicate that the target is not found.
+
+If the target element appears multiple times in the array, the program may return the index of any occurrence of the target element.
+
+CONSTRAINTS:
+
+- 0 <= n <= 10^5
+- -10^9 <= ar[i] <= 10^9
+- -10^9 <= target <= 10^9
+- The array must be sorted in ascending order.
+- The array may contain positive numbers, negative numbers and zero.
+- The array may contain duplicate elements.
+- Array indexing starts from 0.
+- Return the index of the target element if it is present.
+- Return -1 if the target element is not found.
+- The problem must be solved using recursive binary search.
+- Do not use loops or built-in searching methods for searching.
+- The searching operation must have O(log n) time complexity.
+
+TEST CASE 1:
+
+Input:
+5
+10 20 30 40 50
+30
+
+Output:
+target found at index: 2
+
+TEST CASE 2:
+
+Input:
+5
+10 20 30 40 50
+60
+
+Output:
+target not found
+
+TEST CASE 3:
+
+Input:
+7
+-30 -20 -10 0 10 20 30
+-20
+
+Output:
+target found at index: 1
+
+TEST CASE 4:
+
+Input:
+6
+10 20 20 20 30 40
+20
+
+Output:
+target found at index: 2
+
+TEST CASE 5:
+
+Input:
+1
+100
+100
+
+Output:
+target found at index: 0
+
+TIME COMPLEXITY: O(log n)
+
+SPACE COMPLEXITY: O(log n)
