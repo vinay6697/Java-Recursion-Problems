@@ -1,0 +1,121 @@
+1 Print Numbers from 1 to N Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a positive integer n, write a Java program to print all the numbers from 1 to n in ascending
+order using recursion.
+
+EXPLANATION:
+
+The program should print all the natural numbers starting from 1 up to the given number n.
+
+Each number must be printed on a separate line in ascending order.
+
+For example:
+
+If n = 5, the program should print the numbers
+1, 2, 3, 4 and 5.
+
+If n = 3, the program should print the numbers
+1, 2 and 3.
+
+If n = 1, the program should print only 1.
+
+CONSTRAINTS:
+
+- 1 <= n <= 1000
+- The input must be a positive integer.
+- Zero and negative numbers are not allowed.
+- Numbers must be printed in ascending order.
+- Each number must be printed on a separate line.
+- The problem must be solved using recursion.
+- Do not use loops.
+
+TEST CASE 1:
+
+Input:
+5
+
+Output:
+1
+2
+3
+4
+5
+
+TEST CASE 2:
+
+Input:
+3
+
+Output:
+1
+2
+3
+
+TEST CASE 3:
+
+Input:
+1
+
+Output:
+1
+
+TEST CASE 4:
+
+Input:
+7
+
+Output:
+1
+2
+3
+4
+5
+6
+7
+
+TEST CASE 5:
+
+Input:
+10
+
+Output:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+TIME COMPLEXITY: O(n)
+
+The recursive method is called n times, starting
+from n and continuing until n becomes 1.
+
+Each method call performs a constant amount of
+work, including checking the condition and
+printing the number.
+
+As the input increases, the number of recursive
+calls increases linearly.
+
+Therefore, the time complexity is O(n).
+
+SPACE COMPLEXITY: O(n)
+
+Each recursive method call creates a new stack
+frame in the call stack.
+
+Since the maximum recursion depth is n, there
+will be n stack frames before the recursive
+calls start returning.
+
+As the input increases, the memory required by
+the recursive call stack also increases linearly.
+
+Therefore, the auxiliary space complexity is O(n).
