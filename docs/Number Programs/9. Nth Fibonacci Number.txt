@@ -1,0 +1,82 @@
+9. Find the Nth Fibonacci Number Using Recursion
+
+PROBLEM STATEMENT:
+
+Given a non-negative integer n, write a Java program to find and return the nth Fibonacci number using recursion.
+
+EXPLANATION:
+
+The Fibonacci series is a sequence of numbers in which each number is obtained by adding the two preceding numbers. The series starts with 0 and 1.
+
+Fibonacci Series:
+
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, ...
+
+The Fibonacci numbers are defined as:
+
+F(0) = 0
+F(1) = 1
+F(n) = F(n-1) + F(n-2), for n >= 2
+
+For example:
+
+If n = 5, the fifth Fibonacci number is 5.
+If n = 7, the seventh Fibonacci number is 13.
+If n = 10, the tenth Fibonacci number is 55.
+
+The program should return only the Fibonacci number at the given position, rather than printing the entire Fibonacci series.
+
+CONSTRAINTS:
+
+- 0 <= n <= 30
+- The input must be a non-negative integer.
+- Negative numbers are not allowed.
+- The 0th Fibonacci number is 0.
+- The 1st Fibonacci number is 1.
+- The result must be represented using the long data type.
+- The problem must be solved using recursion.
+- Do not use loops or built-in methods to calculate Fibonacci numbers.
+
+TEST CASE 1:
+
+Input:
+0
+
+Output:
+The 0th fibonacci number is:0
+
+TEST CASE 2:
+
+Input:
+1
+
+Output:
+The 1th fibonacci number is:1
+
+TEST CASE 3:
+
+Input:
+5
+
+Output:
+The 5th fibonacci number is:5
+
+TEST CASE 4:
+
+Input:
+10
+
+Output:
+The 10th fibonacci number is:55
+
+TEST CASE 5:
+
+Input:
+20
+
+Output:
+The 20th fibonacci number is:6765
+
+TIME COMPLEXITY: O(2^n)
+
+SPACE COMPLEXITY: O(n)

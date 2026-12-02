@@ -1,0 +1,80 @@
+1. Check Whether a Given Array Is Sorted Using Recursion
+
+PROBLEM STATEMENT:
+
+Given an integer array of size n, write a Java program to check whether the given array is sorted in strictly increasing order using recursion.
+
+If the array is sorted, print "Array is sorted". Otherwise, print "Array is not sorted".
+
+EXPLANATION:
+
+An array is considered sorted in strictly increasing order if every element is smaller than the element immediately following it.
+
+For example:
+
+If the array is [1, 2, 3, 4, 5], it is sorted because every element is smaller than the next element.
+
+If the array is [1, 3, 2, 4, 5], it is not sorted because 3 is greater than 2.
+
+If the array is [1, 2, 2, 3, 4], it is not strictly increasing because it contains consecutive equal elements.
+
+An array containing only one element is always considered sorted.
+
+CONSTRAINTS:
+
+- 1 <= n <= 1000
+- -10^9 <= ar[i] <= 10^9
+- The array must contain at least one element.
+- The array must be checked for strictly increasing order.
+- Duplicate elements are not allowed in a strictly increasing array.
+- The problem must be solved using recursion.
+- Do not use loops or built-in sorting methods.
+
+TEST CASE 1:
+
+Input:
+5
+1 2 3 4 5
+
+Output:
+Array is sorted
+
+TEST CASE 2:
+
+Input:
+5
+1 3 2 4 5
+
+Output:
+Array is not sorted
+
+TEST CASE 3:
+
+Input:
+5
+1 2 2 3 4
+
+Output:
+Array is not sorted
+
+TEST CASE 4:
+
+Input:
+1
+10
+
+Output:
+Array is sorted
+
+TEST CASE 5:
+
+Input:
+4
+5 1 2 3
+
+Output:
+Array is not sorted
+
+TIME COMPLEXITY: O(n)
+
+SPACE COMPLEXITY: O(n)

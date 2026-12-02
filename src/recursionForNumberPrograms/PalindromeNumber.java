@@ -28,5 +28,4 @@ public class PalindromeNumber {
 		
 		return rev;
 	}
-
 }
